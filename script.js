@@ -1,0 +1,1 @@
+function search(){let q=document.getElementById("q").value.toLowerCase();document.querySelectorAll(".book").forEach(x=>x.style.display=x.innerText.toLowerCase().includes(q)?"block":"none")}
